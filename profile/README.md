@@ -1,7 +1,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="banner-dark.png">
   <source media="(prefers-color-scheme: light)" srcset="banner-light.png">
-  <img alt="Hearthcroft: your home's intelligence" src="banner-dark.png" width="100%">
+  <img alt="Hearthcroft: your family's intelligence" src="banner-dark.png" width="100%">
 </picture>
 
 <br>
